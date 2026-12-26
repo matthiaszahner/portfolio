@@ -2,9 +2,9 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <title>Matthias Zahner – Redakteur, Social Media & Unternehmenskommunikation</title>
+  <title>Matthias Zahner | Journalist und Crossmedia-Redakteur</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Matthias Zahner ist Redakteur und Social-Media-Manager mit Schwerpunkt Unternehmenskommunikation, Social Media und Sport- bzw. Vereinskommunikation. Portfolio mit Arbeitsproben aus Redaktion, Online-Journalismus und Social Media.">
+  <meta name="description" content="Matthias Zahner ist Journalist und Crossmedia-Redakteur. Arbeitsproben: Reportagen, Interviews, Kolumnen, Reels und Videos für drs.de, Match.Report, Zeitung und Klinikum.">
   <link rel="canonical" href="https://matthiaszahner.github.io/portfolio/">
   <meta name="robots" content="index,follow">
 
@@ -13,10 +13,11 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Matthias Zahner",
-    "jobTitle": "Redakteur und Social-Media-Manager",
-    "description": "Redakteur mit Schwerpunkt Unternehmenskommunikation, Social Media und Sport- bzw. Vereinskommunikation.",
+    "jobTitle": "Crossmedia-Redakteur",
+    "description": "Journalist und Crossmedia-Redakteur für Text, Video und Social Media.",
     "email": "mailto:matthias.zahner2311@gmail.com",
-    "url": "https://matthiaszahner.github.io/portfolio/"
+    "url": "https://matthiaszahner.github.io/portfolio/",
+    "sameAs": ["https://www.linkedin.com/in/matthias-zahner"]
   }
   </script>
 
@@ -142,7 +143,7 @@
     .nav-links a:hover { color: var(--text); }
     .nav-links a:hover::after { width: 100%; }
 
-    .nav-cta {
+    .nav-links a.nav-cta {
       padding: 7px 12px;
       border-radius: 999px;
       border: 1px solid rgba(37,99,235,0.55);
@@ -604,37 +605,6 @@
 
     .contact-mail span { font-size: 18px; }
 
-    form { display: grid; gap: 8px; font-size: 12px; }
-
-    label {
-      display: grid;
-      gap: 4px;
-      color: #111827;
-      font-size: 12px;
-    }
-
-    input, textarea {
-      padding: 7px 9px;
-      border-radius: 10px;
-      border: 1px solid rgba(148,163,184,0.9);
-      background: #ffffff;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 13px;
-    }
-
-    textarea { min-height: 90px; resize: vertical; }
-
-    input::placeholder, textarea::placeholder { color: #9ca3af; }
-
-    .form-note {
-      font-size: 11px;
-      color: var(--text-soft);
-      margin-top: 2px;
-    }
-
-    .form-submit { margin-top: 4px; justify-self: flex-start; }
-
     footer {
       border-top: 1px solid var(--border);
       padding: 16px 20px 18px;
@@ -692,6 +662,31 @@
       font-size: 12px;
     }
 
+    /* Arbeitsproben */
+    .group-title { font-size: 15px; margin: 26px 0 10px; color: #0f172a; }
+    .group-title:first-of-type { margin-top: 8px; }
+    .proof-grid { columns: 2; column-gap: 14px; }
+    .proof { break-inside: avoid; margin-bottom: 14px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 16px; box-shadow: var(--shadow-subtle); font-size: 14px; line-height: 1.55; }
+    .proof h4 { margin: 8px 0 8px; font-size: 16px; line-height: 1.3; color: #111827; }
+    .proof .work-item-tag { display: inline-block; font-size: 12px; }
+    .proof dl { margin: 0 0 10px; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 5px 10px; }
+    .proof dt { font-weight: 600; color: #111827; }
+    .proof dd { margin: 0; color: var(--text-soft); }
+    .proof ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+    .proof li a { font-weight: 600; }
+    .video-load { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 100%; border: 0; border-radius: 12px; margin-bottom: 12px; padding: 16px; overflow: hidden; cursor: pointer; font: inherit; color: #eff6ff; background: linear-gradient(135deg, #1e3a8a, #0f172a); aspect-ratio: 16 / 9; }
+    .video-load strong { font-size: 30px; line-height: 1; }
+    .video-load small { font-size: 12px; color: #cbd5e1; }
+    .video-load:focus-visible, a:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+    
+    .video-frame { display: block; width: 100%; border: 0; border-radius: 12px; margin-bottom: 12px; aspect-ratio: 16 / 9; background: #000; }
+    .video-frame.portrait { aspect-ratio: 9 / 16; max-width: 270px; margin-inline: auto; }
+    .stations { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 14px; line-height: 1.5; color: var(--text-soft); }
+    .stations span { display: block; font-size: 12px; color: #1d4ed8; }
+    .stations strong { color: #111827; }
+    .card p, .contact-box p, .section-sub { font-size: 14px; }
+    .hero-card p { font-size: 12px; }
+
     /* Tablet / kleines Notebook */
     @media (max-width: 880px) {
       .nav {
@@ -707,7 +702,7 @@
         font-size: 12px;
       }
 
-      .nav-cta {
+      .nav-links a.nav-cta {
         margin-left: auto;
         padding: 6px 10px;
         font-size: 11px;
@@ -754,6 +749,8 @@
 
       .hero-grid { grid-template-columns: minmax(0, 1fr); }
 
+      .proof-grid { columns: 1; }
+
       .grid-3,
       .process-grid,
       .work-columns { grid-template-columns: minmax(0, 1fr); }
@@ -774,470 +771,308 @@
         <div class="avatar-circle">MZ</div>
         <div class="brand-text">
           <strong>Matthias Zahner</strong>
-          <span>Redaktion · Social Media · Kommunikation</span>
+          <span>Text · Video · Social Media</span>
         </div>
       </div>
       <nav class="nav-links">
+        <a href="#work">Arbeitsproben</a>
         <a href="#about">Über mich</a>
         <a href="#focus">Schwerpunkte</a>
-        <a href="#work">Arbeitsproben</a>
-        <a href="#process">Arbeitsweise</a>
-        <a href="#contact">Kontakt</a>
-        <a href="#contact" class="nav-cta">
-          <span>•</span> Lass uns sprechen
-        </a>
+        <a href="#contact" class="nav-cta">Kontakt</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" id="top">
       <div>
         <div class="badge">
           <div class="badge-dot"></div>
-          Verbindet Journalismus & Unternehmenskommunikation
+          Journalist und Crossmedia-Redakteur
         </div>
-        <h1>
-          Matthias Zahner – Redaktion & Social Media<br>
-          für <span class="accent">klare, glaubwürdige Kommunikation</span>.
-        </h1>
+        <h1>Ich erzähle Geschichten <span class="accent">in Text, Bild und Video</span>.</h1>
         <p class="hero-lead">
-          Ich bin Redakteur mit journalistischem Hintergrund und Social-Media-Schwerpunkt.
-          Ich bringe Themen auf den Punkt – redaktionell fundiert, digital gedacht.
+          Gelernt habe ich das in der Lokalzeitung. Heute schreibe, filme und schneide ich
+          für die Diözese Rottenburg-Stuttgart. Am Wochenende gehört die Zeit dem
+          Amateurfußball: Für Match.Report schreibe ich die Kolumne „So gesehen“.
         </p>
         <div class="hero-tags">
-          <span class="chip accent-chip">Redaktion & Storytelling</span>
-          <span class="chip">Social-Media-Content</span>
-          <span class="chip">Unternehmenskommunikation</span>
-          <span class="chip">Pressearbeit & Vereine</span>
+          <span class="chip accent-chip">Reportage und Interview</span>
+          <span class="chip">Video und Reels</span>
+          <span class="chip">Social Media und Community</span>
+          <span class="chip">Interne Kommunikation</span>
         </div>
         <div class="hero-actions">
-          <a href="#work" class="btn-primary">
-            Arbeitsproben ansehen
-            <span>↘</span>
-          </a>
-          <a href="#about" class="btn-ghost">
-            <span>◎</span> Mehr über mich
-          </a>
-        </div>
-        <div class="hero-meta">
-          <strong>Aktueller Fokus:</strong> Unternehmenskommunikation an der Schnittstelle von
-          Redaktion, Social Media und strategischer Kommunikation.
+          <a href="#work" class="btn-primary">Arbeitsproben ansehen</a>
+          <a href="#about" class="btn-ghost">Mehr über mich</a>
         </div>
       </div>
 
       <aside class="hero-right">
-        <img src="Foto_Matthias%20Zahner.png" alt="Matthias Zahner" style="
-          width: 100%;
-          max-width: 260px;
-          border-radius: 22px;
-          box-shadow: 0 10px 30px rgba(15,23,42,0.15);
-          margin-bottom: 20px;
-          display: block;
-          margin-left: auto;
-          margin-right: auto;
-        ">
+        <img src="data:image/webp;base64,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" alt="Porträt von Matthias Zahner" width="260" height="325" style="width:100%;max-width:260px;height:auto;border-radius:22px;display:block;margin:0 auto 18px;">
         <div class="hero-grid">
-          <div class="hero-card">
-            <h3>Journalistischer Hintergrund</h3>
-            <p>
-              Volontierter Redakteur mit mehrjähriger Erfahrung im Newsroom
-              und in der lokalen Berichterstattung.
-            </p>
-          </div>
-
-          <div class="hero-card">
-            <h3>Unternehmenskommunikation</h3>
-            <p>
-              Social Media, interne Kommunikation und Marketingaktionen
-              in einem Großklinikum – mit Fokus auf Zielgruppen und Tonalität.
-            </p>
-          </div>
-
-          <div class="hero-card">
-            <div class="hero-stat">Sport & Vereine</div>
-            <p>
-              Ehrenamtlicher Pressesprecher und Social-Media-Betreuung
-              für einen Tennisclub – von Pressemitteilung bis Turnier-Reel.
-            </p>
-          </div>
-
-          <div class="hero-card">
-            <h3>Weiterbildung Social Media</h3>
-            <p>
-              Weiterbildung im Social-Media-Marketing erfolgreich abgeschlossen –
-              Strategie, Content-Formate, Plattformlogiken, Ads-Grundlagen.
-            </p>
-          </div>
-        </div>
-
-        <div class="hero-pill">
-          Praxis aus Redaktion, Klinikkommunikation, Sport- & Vereinsarbeit.
+          <div class="hero-card"><h3>drs.de</h3><p>Artikel, Interviews, Videos und Social Media für die Diözese.</p></div>
+          <div class="hero-card"><h3>Match.Report</h3><p>Kolumne und Online-Inhalte über den Amateurfußball.</p></div>
+          <div class="hero-card"><h3>Zeitung</h3><p>Volontariat beim Schwarzwälder Boten, danach Sportredakteur beim Zollern-Alb-Kurier.</p></div>
+          <div class="hero-card"><h3>Klinikum</h3><p>Reels, Blog und Intranet im Schwarzwald-Baar-Klinikum.</p></div>
         </div>
       </aside>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about">
-      <header>
-        <div class="section-label">Über mich</div>
-        <h2 class="section-title">Redakteur mit Blick für Content & Kanäle</h2>
-        <p class="section-sub">
-          Ich komme aus dem Journalismus, denke in Geschichten und Zielgruppen
-          und übersetze Inhalte in Formate – von der Reportage über Blogartikel
-          bis zur Social-Media-Serie. Mein Ziel ist Kommunikation, die verständlich,
-          glaubwürdig und nah an den Menschen ist.
-        </p>
-      </header>
-
-      <div class="two-col">
-        <div class="card">
-          <h3>Profil</h3>
-          <p>
-            Nach meinem Journalistik-Studium (B.A.) war ich mehrere Jahre als Redakteur tätig
-            und habe lokale Themen, Menschen und Geschichten für verschiedene Zielgruppen
-            aufbereitet. In der Unternehmenskommunikation eines Klinikums habe ich
-            Social-Media-Kanäle, interne Formate und Marketingaktionen mitentwickelt
-            und umgesetzt.
-          </p>
-          <p>
-            Parallel dazu engagiere ich mich als Pressesprecher für einen Tennisclub
-            und betreue dort sowohl die klassische Pressearbeit als auch Social-Media-Kanäle.
-            Eine berufsbegleitende Weiterbildung im Social-Media-Marketing habe ich erfolgreich abgeschlossen.
-          </p>
-
-          <!-- YOUTUBE REEL -->
-          <div class="video-wrap">
-            <div class="video-portrait">
-              <iframe
-                src="https://www.youtube.com/embed/DcK7MyxS9Zk"
-                title="Reel Matthias Zahner"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen>
-              </iframe>
-            </div>
-          </div>
-          <div class="video-link">
-            <a href="https://www.youtube.com/shorts/DcK7MyxS9Zk" target="_blank" rel="noreferrer">
-              Video auf YouTube öffnen
-            </a>
-          </div>
-
-          <ul class="meta-list">
-            <li>Journalistik-Studium (B.A.), Macromedia Hochschule</li>
-            <li>Volontariat & mehrjährige Erfahrung als Redakteur</li>
-            <li>Social-Media- und Marketingpraxis in der Unternehmenskommunikation</li>
-            <li>Pressearbeit & Social Media im Sportverein</li>
-          </ul>
-
-          <div class="pill-row">
-            <span class="pill">Storytelling</span>
-            <span class="pill">Redaktionelle Konzepte</span>
-            <span class="pill">Content-Planung</span>
-            <span class="pill">Community Management</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <h3>Kommunikative Ausrichtung</h3>
-          <p>
-            Ich arbeite an der Schnittstelle von klassischer Pressearbeit und digitalen Kanälen:
-            Presseinfos, Website, Newsletter, Social Media und interne Formate. Diesen Mix setze ich
-            besonders gern dort ein, wo Kommunikation strategisch gedacht und pragmatisch umgesetzt wird.
-          </p>
-          <p>
-            Ich arbeite gern konzeptionell, klar strukturiert und pragmatisch:
-            lieber eine saubere Story mit klarem Ziel als zehn lose Ideen ohne Wirkung.
-          </p>
-
-          <ul class="meta-list">
-            <li>Schnittstelle von Redaktion, Social Media & Strategie</li>
-            <li>Kommunikation, die Positionen klärt statt sie zu vernebeln</li>
-            <li>Saubere, verständliche Sprache – ohne Worthülsen</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOCUS -->
-    <section id="focus">
-      <header>
-        <div class="section-label">Schwerpunkte</div>
-        <h2 class="section-title">Was ich konkret einbringe</h2>
-        <p class="section-sub">
-          Ich bringe journalistische Sorgfalt, Social-Media-Know-how und ein Verständnis
-          für Organisationen zusammen. Einige Schwerpunkte, die ich in Projekte mitnehme:
-        </p>
-      </header>
-
-      <div class="grid-3">
-        <div class="skill-card">
-          <h3>Redaktion & Storytelling</h3>
-          <p>
-            Recherchieren, strukturieren, verständlich machen – von der Pressemitteilung
-            über Blogartikel bis zur Storyline für eine Kampagne.
-          </p>
-          <div class="skill-meta">
-            <strong>Formate:</strong> Artikel, Reportagen, Blogposts, Newsletter, Presseinfos
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <h3>Social-Media-Content</h3>
-          <p>
-            Reels, Posts, Serienformate – zielgruppengerecht, umsetzbar und mit Blick
-            auf Tonalität, Timing und Community.
-          </p>
-          <div class="skill-meta">
-            <strong>Plattformen:</strong> Instagram, Facebook, Blog · Reels, Kurzvideos, Bildposts
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <h3>Unternehmenskommunikation & PR</h3>
-          <p>
-            Themen aus dem Unternehmen heraus entwickeln und so erzählen, dass sie intern wie extern ankommen.
-          </p>
-          <div class="skill-meta">
-            <strong>Bereiche:</strong> Pressearbeit, interne Kommunikation, Website & Aktionen
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK -->
     <section id="work">
       <header>
         <div class="section-label">Arbeitsproben</div>
-        <h2 class="section-title">Ausgewählte Projekte & Beispiele</h2>
-        <p class="section-sub">
-          Ein paar Einblicke in meine Arbeit – von Social-Media-Reels über Blogartikel
-          bis zur Vereins- und Sportkommunikation. Weitere Beispiele stelle ich auf Anfrage gern zusammen.
-        </p>
+        <h2 class="section-title">Vom Stadion bis nach Kapstadt</h2>
+        <p class="section-sub">Eine Auswahl aus elf Jahren. Bei jeder Arbeit steht dabei, was ich selbst gemacht habe.</p>
       </header>
-
-      <div class="work-section">
-        <div class="work-list">
-          <div class="work-item">
-            <div class="work-item-header">
-              <span class="work-item-title">Reels rund um Klinik-Alltag & Aktionen</span>
-              <span class="work-item-tag">Social Media · Reels</span>
-            </div>
-            <p>
-              Kurze, zielgruppengerechte Reels für Instagram – von saisonalen Anlässen
-              bis zu Einblicken in den Klinikalltag.
-            </p>
-            <a href="https://www.instagram.com/reel/DGi5luPNKJ7/" target="_blank" rel="noreferrer">
-              Fasnet-Reel im Klinik-Kontext
-            </a>
-            <br>
-            <a href="https://www.instagram.com/reel/DF73-Cwypj1/" target="_blank" rel="noreferrer">
-              Reel zum Tag des Notrufs
-            </a>
-            <br>
-            <a href="https://www.instagram.com/reel/DEQV-hPI622/" target="_blank" rel="noreferrer">
-              Neujahrsgrüße & Jahresauftakt
-            </a>
-            <p class="work-meta-line">
-              Rolle: Idee, Konzeption, Text/Bildsprache, Schnitt & Umsetzung.
-            </p>
-          </div>
-
-          <div class="work-item">
-            <div class="work-item-header">
-              <span class="work-item-title">Blogartikel „Sterilisationsassistent“</span>
-              <span class="work-item-tag">Blog · Storytelling</span>
-            </div>
-            <p>
-              Einblicke in einen wenig bekannten, aber zentralen Beruf im Klinikbetrieb –
-              verständlich, nah an den Menschen und mit Fokus auf Wertschätzung.
-            </p>
-            <a href="https://www.sbk-vs.de/blog/blog_details.php/Steril-sicher-und-spannend-Einblicke-in-den-anspruchsvollen-Job-des-Sterilisationsassistenten-3037" target="_blank" rel="noreferrer">
-              Blogbeitrag lesen
-            </a>
-            <p class="work-meta-line">
-              Rolle: Recherche, Interviewführung, Text, Abstimmung mit Fachbereich.
-            </p>
-          </div>
-
-          <div class="work-item">
-            <div class="work-item-header">
-              <span class="work-item-title">Blogartikel „Case Managerin“</span>
-              <span class="work-item-tag">Blog · Porträt</span>
-            </div>
-            <p>
-              Porträt über die Arbeit als Case-Managerin im Krankenhaus – mit Fokus
-              auf Patientenperspektive und zwischenmenschliche Aspekte.
-            </p>
-            <a href="https://www.sbk-vs.de/blog/blog_details.php/+Unglaubliche-Dankbarkeit-Case-Manager-bekommen-viel-zur%C3%BCck-2990" target="_blank" rel="noreferrer">
-              Blogbeitrag lesen
-            </a>
-            <p class="work-meta-line">
-              Rolle: Konzeption, Interview, Text, Feinschliff in enger Abstimmung mit der Praxis.
-            </p>
-          </div>
+        <h3 class="group-title">Diözese Rottenburg-Stuttgart, seit 2026</h3>
+        <div class="proof-grid">
+          <article class="proof">
+            
+            <span class="work-item-tag">Reportage · Fotos</span>
+            <h4>Ein Stadion singt Weihnachten herbei</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Rund 10.000 Menschen singen im Gazi-Stadion auf der Waldau. Wer nicht dabei war, soll den Abend trotzdem hören und sehen.</dd>
+              <dt>Mein Anteil</dt><dd>Vor Ort recherchiert, geschrieben und fotografiert.</dd>
+              <dt>Ergebnis</dt><dd>Reportage mit eigenen Bildern auf drs.de, Dezember 2026.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.drs.de/aktuelles/ein-stadion-singt-weihnachten-herbei/" target="_blank" rel="noopener noreferrer">Reportage lesen</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Bericht · Fotos</span>
+            <h4>„Wir sind nicht allein“</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Ein Agrarwissenschaftler aus Adigrat erzählt, wie die Menschen in der äthiopischen Region Tigray die neuen Kämpfe erleben.</dd>
+              <dt>Mein Anteil</dt><dd>Text und Fotos.</dd>
+              <dt>Ergebnis</dt><dd>Bericht auf drs.de, Oktober 2026.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.drs.de/aktuelles/wir-sind-nicht-allein/" target="_blank" rel="noopener noreferrer">Bericht lesen</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Interview · Kirche der Zukunft</span>
+            <h4>„Was wir nicht kennen, ist unheimlich“</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Die Diözese verändert sich, und das macht vielen Angst. Trauerbegleiterin Anke Keil erklärt, warum Abschiede dazugehören.</dd>
+              <dt>Mein Anteil</dt><dd>Interview gemeinsam mit Lea-Theresa Berg.</dd>
+              <dt>Ergebnis</dt><dd>Beitrag zum Prozess „Kirche der Zukunft“ auf drs.de, Oktober 2026.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.drs.de/aktuelles/was-wir-nicht-kennen-ist-unheimlich/" target="_blank" rel="noopener noreferrer">Interview lesen</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            <button type="button" class="video-load" data-video="uWkaQk6OCnA" data-title="Weihnachtsbotschaft abspielen"><strong aria-hidden="true">▶</strong><span>Weihnachtsbotschaft abspielen</span><small>Beim Klick lädt das Video von YouTube.</small></button>
+            <span class="work-item-tag">Video · YouTube</span>
+            <h4>Weihnachtsbotschaft von Bischof Klaus Krämer</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Drei Minuten, ein Gedanke: Wer für andere da ist, wird zum Lichtblick.</dd>
+              <dt>Mein Anteil</dt><dd>Dreh und Schnitt im Team, an der Konzeption mitgearbeitet.</dd>
+              <dt>Ergebnis</dt><dd>Veröffentlicht am 25. Dezember 2026 auf dem YouTube-Kanal der Diözese.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=uWkaQk6OCnA" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            <button type="button" class="video-load portrait" data-video="yH38qj251qQ" data-title="Short abspielen"><strong aria-hidden="true">▶</strong><span>Short abspielen</span><small>Beim Klick lädt das Video von YouTube.</small></button>
+            <span class="work-item-tag">Short · Humor</span>
+            <h4>Gottes Timing ist perfekt</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Glaube darf auch lustig sein. Dafür reichen 24 Sekunden.</dd>
+              <dt>Mein Anteil</dt><dd>Dreh und Schnitt im Team, an der Konzeption mitgearbeitet. Außerdem spiele ich mit.</dd>
+              <dt>Ergebnis</dt><dd>Short auf dem YouTube-Kanal der Diözese, Oktober 2026.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.youtube.com/shorts/yH38qj251qQ" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen</a></li>
+            </ul>
+          </article>
         </div>
-
-        <div class="work-columns">
-          <div class="work-item">
-            <div class="work-item-header">
-              <span class="work-item-title">Vereinskommunikation TC Nusplingen</span>
-              <span class="work-item-tag">Presse & Social Media</span>
-            </div>
-            <p>
-              Als ehrenamtlicher Pressesprecher des TC Nusplingen verantworte ich
-              Pressearbeit, Social-Media-Inhalte und die Kommunikation rund um Turniere
-              und Veranstaltungen.
-            </p>
-
-            <a href="https://www.instagram.com/p/DNS-egbtXce/?hl=de" target="_blank" rel="noreferrer">
-              Reel · Sponsoren & Saisonrückblick
-            </a><br>
-            <a href="https://www.instagram.com/p/DMxWiVEtIvI/?hl=de" target="_blank" rel="noreferrer">
-              Reel · Jedermannturnier – Eindrücke vom Tennis-Wochenende
-            </a><br>
-            <a href="https://www.instagram.com/p/DMNFqHQtlO9/" target="_blank" rel="noreferrer">
-              Reel · Vorschau auf das Tenniswochenende
-            </a>
-
-            <p class="work-meta-line">
-              Rolle: Konzept, Text/Bildsprache, Schnitt & Umsetzung der Reels sowie
-              klassische Pressearbeit für den Verein.
-            </p>
-          </div>
-
-          <div class="work-item">
-            <div class="work-item-header">
-              <span class="work-item-title">Online-Journalismus & Gastbeiträge</span>
-              <span class="work-item-tag">Stuttgarter Zeitung · kapstadt.com</span>
-            </div>
-            <p>
-              Ausgewählte Beiträge für die Stuttgarter Zeitung und das Kapstadt-Magazin
-              „kapstadt.com“ – von Interviews über Sport bis zu Reise- und Erlebnisreportagen.
-            </p>
-
-            <p><strong>Stuttgarter Zeitung:</strong></p>
-            <a href="https://www.stuttgarter-zeitung.de/inhalt.interview-mit-kommentator-friedrich-zuschauern-nicht-auf-den-wecker-gehen.fb9a9f4f-cad0-4b71-bd19-e13511fb840f.html" target="_blank" rel="noreferrer">
-              Interview mit Kommentator Friedrich – Zuschauern nicht auf den Wecker gehen
-            </a><br>
-            <a href="https://www.stuttgarter-zeitung.de/inhalt.fussballschuhe-bei-der-wm-bunte-treter-sind-angesagt.e9f8d830-51fc-4cd2-ade1-6ee6c00e692b.html" target="_blank" rel="noreferrer">
-              Fußballschuhe bei der WM – Bunte Treter sind angesagt
-            </a><br>
-            <a href="https://www.stuttgarter-zeitung.de/inhalt.wettbewerb-speichern-unter-was-war-nochmal-eine-diskette.ddb03e8b-e362-490f-a386-4ce1c813e6df.html" target="_blank" rel="noreferrer">
-              Wettbewerb „Speichern unter…“ – Was war nochmal eine Diskette?
-            </a>
-
-            <p style="margin-top: 6px;"><strong>kapstadt.com / Blog:</strong></p>
-            <a href="https://kapstadtcom.blogspot.com/2015/03/urlaubsfeeling-beim-beer-pong-turnier.html" target="_blank" rel="noreferrer">
-              Urlaubsfeeling beim Beer-Pong-Turnier
-            </a><br>
-            <a href="https://kapstadtcom.blogspot.com/2015/03/garden-route-uber-sudtirol-nach-hawaii.html" target="_blank" rel="noreferrer">
-              Garden Route – über Südtirol nach Hawaii
-            </a><br>
-            <a href="https://kapstadtcom.blogspot.com/2015/05/township-tour-von-innen-sieht-die-welt.html" target="_blank" rel="noreferrer">
-              Township-Tour – Von innen sieht die Welt anders aus
-            </a>
-
-            <p class="work-meta-line">
-              Rolle: Recherche, Interviews, Text, Auswahl von Beispielen und Struktur der Beiträge.
-            </p>
-          </div>
+        <h3 class="group-title">Zeitung, Sport und Reise</h3>
+        <div class="proof-grid">
+          <article class="proof">
+            
+            <span class="work-item-tag">Kolumne · Match.Report</span>
+            <h4>„So gesehen“</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Den Amateurfußball im Zollernalbkreis kommentieren, mit klarer Meinung und Ironie.</dd>
+              <dt>Mein Anteil</dt><dd>Thema, Recherche und Text.</dd>
+              <dt>Ergebnis</dt><dd>Meine Kolumne auf matchreport.de, 2026.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://matchreport.de/durst-wie-nach-90-minuten/" target="_blank" rel="noopener noreferrer">Durst wie nach 90 Minuten</a></li>
+              <li><a href="https://matchreport.de/einmal-augen-zu-und-durch/" target="_blank" rel="noopener noreferrer">Einmal Augen zu und durch</a></li>
+              <li><a href="https://matchreport.de/zu-erfolgreich-fuer-ein-interim/" target="_blank" rel="noopener noreferrer">Zu erfolgreich für ein Interim</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Feature · Schwarzwälder Bote</span>
+            <h4>Kampf gegen das elitäre Image</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Golf gilt als teuer und abgehoben. Was tun die Clubs in der Region dagegen?</dd>
+              <dt>Mein Anteil</dt><dd>Recherche auf dem Platz, Selbstversuch mit Schläger, Text.</dd>
+              <dt>Ergebnis</dt><dd>1. Platz im hausinternen Volontärswettbewerb 2016, Kategorie Text.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://drive.google.com/file/d/1EdNHoOcUnsOh3q29ZLpV7zPuIFULfXek/view" target="_blank" rel="noopener noreferrer">Zeitungsseite öffnen (PDF)</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Interview · Zollern-Alb-Kurier</span>
+            <h4>„Es ist eine Gratwanderung“</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Nico Willig, U19-Trainer des VfB Stuttgart, blickt auf seine Zeit als Interimscoach der Profis und den Abstieg 2019.</dd>
+              <dt>Mein Anteil</dt><dd>Interview und Text.</dd>
+              <dt>Ergebnis</dt><dd>Erschienen im Zollern-Alb-Kurier, April 2020.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://drive.google.com/file/d/1B7H_VK6GnsWG5ktH40RAcfXFemQOGSVL/view" target="_blank" rel="noopener noreferrer">Zeitungsseite öffnen (PDF)</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Reisereportagen · kapstadt.com</span>
+            <h4>Fünf Monate Kapstadt</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Leserinnen und Lesern Lust auf Südafrika machen, mit Tipps aus erster Hand.</dd>
+              <dt>Mein Anteil</dt><dd>Selbst gewandert, gefahren, recherchiert und geschrieben.</dd>
+              <dt>Ergebnis</dt><dd>Reportagen im Blog des Kapstadt-Magazins, 2015.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://kapstadtcom.blogspot.com/2015/05/viele-wege-fuhren-auf-den-tafelberg-der.html" target="_blank" rel="noopener noreferrer">Auf dem Smuts Track zum Tafelberg</a></li>
+              <li><a href="https://kapstadtcom.blogspot.com/2015/03/garden-route-uber-sudtirol-nach-hawaii.html" target="_blank" rel="noopener noreferrer">Garden Route: Über Südtirol nach Hawaii und wieder zurück</a></li>
+              <li><a href="https://kapstadtcom.blogspot.com/2015/05/township-tour-von-innen-sieht-die-welt.html" target="_blank" rel="noopener noreferrer">Township-Tour: Von innen sieht die Welt ganz anders aus</a></li>
+            </ul>
+          </article>
         </div>
-      </div>
+        <h3 class="group-title">Social Media und Unternehmenskommunikation</h3>
+        <div class="proof-grid">
+          <article class="proof">
+            
+            <span class="work-item-tag">Reels · Schwarzwald-Baar-Klinikum</span>
+            <h4>Was isst das Klinikpersonal an Heiligabend?</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Menschen zeigen, die im Klinikum arbeiten, und die Community zum Mitreden bringen.</dd>
+              <dt>Mein Anteil</dt><dd>Idee, Dreh und Schnitt.</dd>
+              <dt>Ergebnis</dt><dd>Reel zu Weihnachten 2024 auf dem Instagram-Kanal des Klinikums, dazu weitere Reels durchs Jahr.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.instagram.com/reel/DD6ZcS5tqqc/" target="_blank" rel="noopener noreferrer">Weihnachts-Reel</a></li>
+              <li><a href="https://www.instagram.com/reel/DGi5luPNKJ7/" target="_blank" rel="noopener noreferrer">Reel zur Fasnet</a></li>
+              <li><a href="https://www.instagram.com/reel/DF73-Cwypj1/" target="_blank" rel="noopener noreferrer">Reel zum Tag des Notrufs</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Blog · Schwarzwald-Baar-Klinikum</span>
+            <h4>Steril, sicher und spannend</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Ohne Sterilisationsassistenten keine Operation. Den Beruf kennt trotzdem kaum jemand.</dd>
+              <dt>Mein Anteil</dt><dd>Recherche, Interview, Text und Abstimmung mit dem Fachbereich.</dd>
+              <dt>Ergebnis</dt><dd>Beitrag im Klinikblog, Februar 2025.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.sbk-vs.de/blog/blog_details.php/Steril-sicher-und-spannend-Einblicke-in-den-anspruchsvollen-Job-des-Sterilisationsassistenten-3037" target="_blank" rel="noopener noreferrer">Blogbeitrag lesen</a></li>
+            </ul>
+          </article>
+          <article class="proof">
+            
+            <span class="work-item-tag">Ehrenamt · TC Nusplingen</span>
+            <h4>Ein Tennisclub auf Instagram</h4>
+            <dl>
+              <dt>Aufgabe</dt><dd>Turniere ankündigen, Sponsoren danken, den Verein zeigen.</dd>
+              <dt>Mein Anteil</dt><dd>Schriftführer, zuständig für Presse und Instagram. Kanal aufgebaut, Reels konzipiert und geschnitten.</dd>
+              <dt>Ergebnis</dt><dd>Reels aus der Saison 2025.</dd>
+            </dl>
+            <ul>
+              <li><a href="https://www.instagram.com/p/DNS-egbtXce/" target="_blank" rel="noopener noreferrer">Saisonrückblick für die Sponsoren</a></li>
+              <li><a href="https://www.instagram.com/p/DMxWiVEtIvI/" target="_blank" rel="noopener noreferrer">Jedermannturnier</a></li>
+              <li><a href="https://www.instagram.com/p/DMNFqHQtlO9/" target="_blank" rel="noopener noreferrer">Vorschau aufs Tenniswochenende</a></li>
+            </ul>
+          </article>
+        </div>
     </section>
 
-    <!-- PROCESS -->
-    <section id="process">
+    <section id="about">
       <header>
-        <div class="section-label">Arbeitsweise</div>
-        <h2 class="section-title">Wie ich an Projekte herangehe</h2>
-        <p class="section-sub">
-          Ich denke vom Ziel her, arbeite sauber strukturiert und mag klare Entscheidungen.
-          Lieber eine Linie, die trägt, als fünf Kampagnenideen, die niemand umsetzt.
-        </p>
+        <div class="section-label">Über mich</div>
+        <h2 class="section-title">Aus der Lokalredaktion ins Crossmediale</h2>
       </header>
-
-      <div class="process-grid">
-        <div class="process-card">
-          <div class="process-step">01 · Analyse</div>
-          <h3>Situation & Ziel klären</h3>
+      <div class="two-col">
+        <div class="card">
+          <h3>Kurz erzählt</h3>
           <p>
-            Was soll erreicht werden, wen wollen wir erreichen und auf welchen Kanälen?
-            Erst wenn das steht, geht es in die Ideenfindung.
+            Ich habe in Stuttgart Journalistik studiert und beim Schwarzwälder Boten volontiert.
+            Danach stand ich fast sieben Jahre lang für den Zollern-Alb-Kurier an Sportplätzen,
+            in Hallen und auf Tennisanlagen. In der Corona-Zeit lag der Sportteil ganz in meiner Verantwortung.
           </p>
+          <p>
+            Es folgten die Unternehmenskommunikation im Klinikum und eine Weiterbildung im
+            Social-Media-Marketing, Abschlussnote 1,0. Seit Juli 2026 arbeite ich für drs.de. Dort verantworte ich
+            auch die Kommunikation zum Prozess „Kirche der Zukunft“ mit, nach außen und nach innen.
+            Als freier Mitarbeiter schreibe ich ab und zu für die Südwest Presse und den Schwarzwälder Boten.
+          </p>
+          <p>Wie ich vor der Kamera wirke, zeigt dieses kurze Video.</p>
+          <button type="button" class="video-load portrait" data-video="DcK7MyxS9Zk" data-title="Vorstellungsvideo abspielen"><strong aria-hidden="true">▶</strong><span>Vorstellungsvideo abspielen</span><small>Beim Klick lädt das Video von YouTube.</small></button>
+          <p style="text-align:center"><a href="https://www.youtube.com/shorts/DcK7MyxS9Zk" target="_blank" rel="noopener noreferrer">Auf YouTube öffnen</a></p>
         </div>
-
-        <div class="process-card">
-          <div class="process-step">02 · Konzept</div>
-          <h3>Story & Formate festlegen</h3>
-          <p>
-            Inhalte werden zu einer klaren Storyline gebündelt: passende Formate,
-            Tonalität, Frequenz und Aufwand im Blick.
-          </p>
-        </div>
-
-        <div class="process-card">
-          <div class="process-step">03 · Umsetzung</div>
-          <h3>Pragmatisch produzieren</h3>
-          <p>
-            Texte, Reels, Posts, Blogartikel – so produziert, dass sie in den Alltag
-            der Organisation passen und langfristig machbar sind.
-          </p>
+        <div class="card">
+          <h3>Stationen</h3>
+          <ul class="stations">
+            <li><span>seit 07/2026</span><strong>Crossmedia-Redakteur</strong><br>Diözese Rottenburg-Stuttgart</li>
+            <li><span>seit 06/2026</span><strong>Redakteur Online-Content</strong><br>Match.Report, Minijob</li>
+            <li><span>03/2025 bis 09/2025</span><strong>Weiterbildung Social-Media-Marketing</strong><br>WBS Training</li>
+            <li><span>10/2024 bis 02/2025</span><strong>Unternehmenskommunikation, Social Media</strong><br>Schwarzwald-Baar-Klinikum</li>
+            <li><span>11/2017 bis 09/2024</span><strong>Sportredakteur</strong><br>Zollern-Alb-Kurier</li>
+            <li><span>10/2015 bis 10/2017</span><strong>Volontär</strong><br>Schwarzwälder Bote</li>
+            <li><span>03/2015 bis 07/2015</span><strong>Praktikant</strong><br>Kapstadt-Magazin, Südafrika</li>
+            <li><span>10/2011 bis 02/2015</span><strong>Journalistik, B. A.</strong><br>Macromedia Hochschule Stuttgart, Jahrgangsbester</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <section id="focus">
+      <header>
+        <div class="section-label">Schwerpunkte</div>
+        <h2 class="section-title">Das kann ich für Sie tun</h2>
+      </header>
+      <div class="grid-3">
+        <div class="skill-card">
+          <h3>Schreiben</h3>
+          <p>Ich gehe raus, höre zu und mache aus einem sperrigen Thema einen Text, den man zu Ende liest.</p>
+          <div class="skill-meta"><strong>Formate:</strong> Reportage, Interview, Bericht, Kolumne, Blog</div>
+        </div>
+        <div class="skill-card">
+          <h3>Filmen und posten</h3>
+          <p>Idee, Dreh, Schnitt, Veröffentlichung. Danach antworte ich auf die Kommentare.</p>
+          <div class="skill-meta"><strong>Werkzeuge:</strong> Premiere Pro, After Effects, CapCut, Photoshop, Canva, Meta Business Suite</div>
+        </div>
+        <div class="skill-card">
+          <h3>Intern und extern kommunizieren</h3>
+          <p>Aus der Redaktion weiß ich, was Journalisten brauchen. Aus Klinikum und Diözese kenne ich die andere Seite.</p>
+          <div class="skill-meta"><strong>Kanäle:</strong> Website mit TYPO3, Intranet, Social Media</div>
+        </div>
+      </div>
+    </section>
+
     <section id="contact">
       <header>
         <div class="section-label">Kontakt</div>
-        <h2 class="section-title">Lass uns über Kommunikation sprechen</h2>
-        <p class="section-sub">
-          Ob Sie Unterstützung für Social Media, redaktionelle Formate oder
-          die Unternehmenskommunikation insgesamt suchen – ich freue mich über
-          einen Austausch.
-        </p>
+        <h2 class="section-title">Schreiben Sie mir</h2>
       </header>
-
-      <div class="contact-card">
-        <div class="contact-box">
-          <p>
-            Am besten erreichen Sie mich per E-Mail. Auf Wunsch stelle ich gerne
-            weitere Arbeitsproben zusammen oder erläutere meine Rolle in den hier
-            gezeigten Projekten.
-          </p>
-          <div class="contact-row">
-            <a href="mailto:matthias.zahner2311@gmail.com" class="contact-mail">
-              <span>✉</span>
-              <span>E-Mail schreiben</span>
-            </a>
-          </div>
-          <div class="form-note">
-            Hinweis: Das Kontaktformular ist ein statisches Beispiel. Für produktiven Einsatz
-            sollte es an ein Mailsystem oder Backend angebunden werden.
-          </div>
-        </div>
-
-        <div class="contact-box">
-          <form>
-            <label>
-              Name
-              <input type="text" name="name" placeholder="Ihr Name">
-            </label>
-            <label>
-              E-Mail
-              <input type="email" name="email" placeholder="Ihre E-Mail-Adresse">
-            </label>
-            <label>
-              Nachricht
-              <textarea name="message" placeholder="Worum geht es?"></textarea>
-            </label>
-            <button type="submit" class="btn-primary form-submit">
-              Senden (Demo)
-            </button>
-          </form>
+      <div class="contact-box">
+        <p>Sie haben ein Thema, eine Stelle oder eine Frage zu einer Arbeitsprobe? Eine kurze Mail genügt.</p>
+        <div class="contact-row">
+          <a href="mailto:matthias.zahner2311@gmail.com" class="contact-mail">E-Mail schreiben</a>
+          <a href="https://www.linkedin.com/in/matthias-zahner" target="_blank" rel="noopener noreferrer" class="contact-mail">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -1245,14 +1080,24 @@
 
   <footer>
     <div class="footer-inner">
-      <span>© <strong>Matthias Zahner</strong> · Redaktion & Social Media</span>
-      <div class="footer-links">
-        <a href="#top">Nach oben</a>
-        <a href="#work">Arbeitsproben</a>
-        <a href="#contact">Kontakt</a>
-      </div>
+      <span>© 2026 <strong>Matthias Zahner</strong></span>
+      <div class="footer-links"><a href="#top">Nach oben</a></div>
     </div>
   </footer>
 </div>
+<script>
+  document.querySelectorAll('.video-load').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var frame = document.createElement('iframe');
+      frame.className = 'video-frame' + (button.classList.contains('portrait') ? ' portrait' : '');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + button.dataset.video + '?autoplay=1';
+      frame.title = button.dataset.title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.allowFullscreen = true;
+      button.replaceWith(frame);
+    });
+  });
+</script>
 </body>
 </html>
